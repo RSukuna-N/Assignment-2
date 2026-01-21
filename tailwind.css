@@ -4,26 +4,8 @@ body{
   font-optical-sizing: auto;
 
 }
-/* Button */
-.btn {
-    background: linear-gradient(to right, #FF00D6, #7000FF);
-    color: white;
-    padding: 10px 24px;
-    border-radius: 50px; /* Makes it pill-shaped */
-    border: none;
-    font-weight: bold;
-    cursor: pointer;
-    transition: transform 0.2s, opacity 0.2s;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
 
-.btn-gradient:hover {
-    opacity: 0.9;
-    transform: translateY(-1px);
-}
-
-.btn-gradient:active {
-    transform: scale(0.98);
-}
+/* banner */
+/* .banner-container{
+    width: 1600px;
+} */
