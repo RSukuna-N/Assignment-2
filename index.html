@@ -1,109 +1,214 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tech Wave</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="tailwind.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="tailwind.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body class="bg-[#1A0B2E] text-white">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-[#1A0B2E] text-white">
     <!-- Header starts here -->
-    <header class="border-b border-white/10 flex justify-between lg:items-center p-6 lg:gap-20">
-            <p class="text-4xl lg:ml-50 ">Tech <Span style="background: linear-gradient(to right, #FF00D6, #7000FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Wave</Span></p>
+    <header
+      class="border-b border-white/10 flex justify-between lg:items-center p-6 lg:gap-20"
+    >
+      <p class="text-4xl lg:ml-50">
+        Tech
+        <span
+          style="
+            background: linear-gradient(to right, #ff00d6, #7000ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+          "
+          >Wave</span>
+      </p>
 
-        <div >
-            <ul class="hidden lg:flex gap-8">
-                <li><a href="">About</a></li>
-                <li><a href="">Episode</a></li>
-                <li><a href="">Host</a></li>
-            </ul>
-        </div>
+      <div>
+        <ul class="hidden lg:flex gap-8">
+          <li><a href="">About</a></li>
+          <li><a href="">Episode</a></li>
+          <li><a href="">Host</a></li>
+        </ul>
+      </div>
 
-        <button class="lg:mr-50 bg-linear-65 from-purple-500 to-pink-500 rounded-3xl px-6 py-2">Subscribe -></button>
-
+      <button
+        class="lg:mr-50 bg-linear-65 from-purple-500 to-pink-500 rounded-3xl px-6 py-2"
+      >
+        Subscribe ->
+      </button>
     </header>
 
     <main>
-<!-- Background -->
-<div class="relative w-full h-[550px] lg:h-[850px] bg-[url('assets/hero-bg.png')] bg-cover bg-center bg-no-repeat ">
-<!-- Circle and mic -->
-  <div class="absolute  left-1/2 -translate-x-1/2 top-[80px] lg:top-[90px] flex items-center justify-center">
-    
-    <img src="assets/hero-circle.png" alt="Circle" 
-         class="w-[220px] h-[220px] lg:w-[430px] lg:h-[430px]">
+      <!-- Background -->
+      <div
+        class="relative w-full h-[550px] lg:h-[850px] bg-[url('assets/hero-bg.png')] bg-cover bg-center bg-no-repeat"
+      >
+        <!-- Circle and mic -->
+        <div
+          class="absolute left-1/2 -translate-x-1/2 top-[80px] lg:top-[90px] flex items-center justify-center"
+        >
+          <img
+            src="assets/hero-circle.png"
+            alt="Circle"
+            class="w-[220px] h-[220px] lg:w-[430px] lg:h-[430px]"
+          />
 
-    <img src="assets/microphone.png" alt="Microphone" 
-         class="absolute w-[60px] lg:w-[120px] h-auto">
+          <img
+            src="assets/microphone.png"
+            alt="Microphone"
+            class="absolute w-[60px] lg:w-[120px] h-auto"
+          />
 
-    <span class="absolute top-5 right-2 lg:top-12 lg:right-5 w-[75px] lg:w-[75px] h-[35px] lg:h[39px] bg-[#00FF88] text-black text-sm lg:text-base text-center font-medium px-1 lg:px-3 py-2 lg:py-1 rounded-full shadow-lg shadow-green-500/50">
-      NEW
-    </span>
-  </div>
+          <span
+            class="absolute top-5 right-2 lg:top-12 lg:right-5 w-[75px] lg:w-[75px] h-[35px] lg:h[39px] bg-[#00FF88] text-black text-sm lg:text-base text-center font-medium px-1 lg:px-3 py-2 lg:py-1 rounded-full shadow-lg shadow-green-500/50"
+          >
+            NEW
+          </span>
+        </div>
 
-<!-- Rest of banner  -->
-<div class="absolute left-1/2 -translate-x-1/2 top-[320px] lg:top-[560px] w-full max-w-[550px] bottom-[40px] lg:bottom-[101px] flex flex-col items-center text-center">
-    
-    <h1 class="text-white text-4xl lg:text-7xl font-bold">TechWave</h1>
-    
-    <p class="text-gray-400 mt-8 text-sm lg:text-base">
-      Your daily dose of tech insights, productivity hacks, and personal growth
-    </p>
+        <!-- Rest of banner  -->
+        <div
+          class="absolute left-1/2 -translate-x-1/2 top-[320px] lg:top-[560px] w-full max-w-[550px] bottom-[40px] lg:bottom-[101px] flex flex-col items-center text-center"
+        >
+          <h1 class="text-white text-4xl lg:text-7xl font-bold">TechWave</h1>
 
-    <div class="flex flex-row gap-4 mt-[20px] lg:mt-[40px]">
-      <button class=" flex items-center gap-1 bg-gradient-to-r from-purple-500 to-pink-500 px-6 py-2 rounded-full text-white"> <img src="assets/spotify.png" alt="">
-        Listen On Spotify
-      </button>
-      <button class="border border-[#00FF88] px-6 py-2 rounded-full text-[#00FF88]">
-        Subscribe
-      </button>
-    </div>
+          <p class="text-gray-400 mt-8 text-sm lg:text-base">
+            Your daily dose of tech insights, productivity hacks, and personal
+            growth
+          </p>
 
-</div>
-</div>
-<!-- About Podcast -->
-<div class="flex flex-col content-center text-center mx-auto w-[400px] lg:w-7xl border-b border-white/10">
-    <h3 class="font-bold mb-4 text-3xl lg:text-5xl">About the Podcast</h3> 
+          <div class="flex flex-row gap-4 mt-[20px] lg:mt-[40px]">
+            <button
+              class="flex items-center gap-1 bg-gradient-to-r from-purple-500 to-pink-500 px-6 py-2 rounded-full text-white"
+            >
+              <img src="assets/spotify.png" alt="" />
+              Listen On Spotify
+            </button>
+            <button
+              class="border border-[#00FF88] px-6 py-2 rounded-full text-[#00FF88]"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- About Podcast -->
+      <div
+        class="flex flex-col content-center text-center mx-auto w-[400px] lg:w-7xl border-b border-white/10"
+      >
+        <h3 class="font-bold mb-4 text-3xl lg:text-5xl">About the Podcast</h3>
 
-    <p class="font-extralight text-white/80 mb-2 ">TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.</p> 
+        <p class="font-extralight text-white/80 mb-2">
+          TechWave is your go-to podcast for staying ahead in the fast-paced
+          world of technology.
+        </p>
 
-    <p class="font-extralight text-white/80 mb-9 ">We break down complex topics into digestible insights, explore productivity strategies that actually work,
-    and share stories of personal growth from industry leaders</p> 
+        <p class="font-extralight text-white/80 mb-9">
+          We break down complex topics into digestible insights, explore
+          productivity strategies that actually work, and share stories of
+          personal growth from industry leaders
+        </p>
 
-    <p class="font-extralight text-white/80 mb-10 lg:mb-20 ">Join thousands of young professionals and tech enthusiasts who start their day with TechWave.</p>
-    
-</div>
-<!-- Rest about -->
-<div class="grid sm:grid-cols-2 lg:grid-cols-4 w-full max-w-[1200px] mx-auto  text-center sm:mt-10 lg:mt-20 sm:mb-10 lg:mb-30" >
-    <div class=" ">
-        <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">150K+</h3>
-        <p class="text-white/80">Monthly Listeners</p>
-    </div>
+        <p class="font-extralight text-white/80 mb-10 lg:mb-20">
+          Join thousands of young professionals and tech enthusiasts who start
+          their day with TechWave.
+        </p>
+      </div>
+      <!-- Rest about -->
+      <div
+        class="grid sm:grid-cols-2 lg:grid-cols-4 w-full max-w-[1200px] mx-auto text-center sm:mt-10 lg:mt-20 sm:mb-10 lg:mb-30"
+      >
+        <div class=" ">
+          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+            150K+
+          </h3>
+          <p class="text-white/80">Monthly Listeners</p>
+        </div>
 
-    <div class="">
-        <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">200+</h3>
-        <p class="text-white/80">Episodes Published</p>
-    </div>
+        <div class="">
+          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+            200+
+          </h3>
+          <p class="text-white/80">Episodes Published</p>
+        </div>
 
-    <div class="">
-        <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">4.9★</h3>
-        <p class="text-white/80">Average Rating</p>
-    </div>
+        <div class="">
+          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+            4.9★
+          </h3>
+          <p class="text-white/80">Average Rating</p>
+        </div>
 
-     <div class="">
-        <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">50+</h3>
-        <p class="text-white/80">Industry Experts</p>
-    </div>
-</div>
+        <div class="">
+          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+            50+
+          </h3>
+          <p class="text-white/80">Industry Experts</p>
+        </div>
+      </div>
+      <!-- Why Choose TechWave -->
+      <div class=" bg-[#310E3D] mx-auto content-center w-full max-w-[1600px] py-[40px] lg:py-[120px] px-[20px] lg:px-[200px]">
 
+        <h1 class="font-bold text-3xl lg:text-5xl text-center  mb-4 lg:mb-10">Why Choose TechWave</h1>
+
+        <div class="grid sm:grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <div class="bg-[#351165]/40 w-full p-10 rounded-4xl lg:row-span-2">
+          <img class="mb-4" src="assets/headphone.png " alt="" />
+          <h3 class="text-2xl font-bold mb-4 ">Premium Audio Quality</h3>
+          <p class="text-base/[24px] text-white/60">
+            Experience crystal-clear sound with professional-grade recording
+            equipment and expert audio engineering. Every episode is mastered
+            for optimal listening across all devices and platforms.
+          </p>
+        </div>
+
+         <div class="bg-[#351165]/40 w-full p-10 rounded-4xl lg:col-span-2">
+          <img class="mb-4" src="assets/device.png" alt="" />
+          <h3 class="text-2xl font-bold mb-4 ">Mobile Friendly</h3>
+          <p class="text-base/[24px] text-white/60">Listen on the go with seamless mobile experience and offline downloads.</p>
+        </div>
+
+        <div class="bg-[#351165]/40 w-full p-10 rounded-4xl lg:col-span-2">
+          <i class=" mb-4 fa-solid fa-bolt-lightning text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-[3rem] ml-[-8px]"
+          ></i>
+          <h3 class="text-2xl font-bold mb-4">Exclusive Interviews</h3>
+          <p class="text-base/[24px] text-white/60">
+            Get unprecedented access to industry titans, startup founders, and
+            tech visionaries. Our host secures exclusive conversations you won't
+            find anywhere else, diving deep into their journeys, failures, and
+            success strategies.
+          </p>
+        </div>
+       
+        <div class="bg-[#351165]/40 w-full p-10 rounded-4xl lg:col-span-2">
+          <img class="mb-4" src="assets/location.png " alt="" />
+          <h3 class="text-2xl font-bold mb-4">Global Community</h3>
+          <p class="text-base/[24px] text-white/60">Connect with tech enthusiasts from over 120 countries worldwide.</p>
+        </div>
+        <div class="bg-[#351165]/40 w-full p-10 rounded-4xl lg:col-span-1">
+          <img class="mb-4" src="assets/resource.png " alt="" />
+          <h3 class="text-2xl font-bold mb-4 ">Rich Resources</h3>
+          <p class="text-base/[24px] text-white/60">Access show notes, transcripts, and additional learning materials for every episode.</p>
+        </div>
+      </div>
+      </div>
     </main>
 
-    <footer>
-
-    </footer>
-</body>
+    <footer></footer>
+  </body>
 </html>
