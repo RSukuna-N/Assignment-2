@@ -24,9 +24,9 @@
   <body class="bg-[#1A0B2E] text-white">
     <!-- Header starts here -->
     <header
-      class="border-b border-white/10 flex justify-between lg:items-center p-6 lg:gap-20"
+      class="border-b border-white/10 flex justify-center lg:justify-between items-center p-6 gap-6.5 lg:gap-20"
     >
-      <p class="text-4xl lg:ml-50">
+      <p class="text-4xl lg:text-7xl font-bold">
         Tech
         <span
           style="
@@ -130,31 +130,31 @@
       </div>
       <!-- Rest about -->
       <div
-        class="grid sm:grid-cols-2 lg:grid-cols-4 w-full max-w-[1200px] mx-auto text-center sm:mt-10 lg:mt-20 sm:mb-10 lg:mb-30"
+        class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 w-full max-w-[1200px] mx-auto text-center sm:mt-10 lg:mt-20 sm:mb-10 lg:mb-30"
       >
         <div class=" ">
-          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+          <h3 class="text-[#00FF88] text-3xl  lg:text-5xl font-black mb-4">
             150K+
           </h3>
           <p class="text-white/80">Monthly Listeners</p>
         </div>
 
         <div class="">
-          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+          <h3 class="text-[#00FF88] text-3xl  lg:text-5xl font-black mb-4">
             200+
           </h3>
           <p class="text-white/80">Episodes Published</p>
         </div>
 
         <div class="">
-          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+          <h3 class="text-[#00FF88] text-3xl  lg:text-5xl font-black mb-4">
             4.9★
           </h3>
           <p class="text-white/80">Average Rating</p>
         </div>
 
         <div class="">
-          <h3 class="text-[#00FF88] sm:text-4xl lg:text-5xl font-black mb-4">
+          <h3 class="text-[#00FF88] text-3xl  lg:text-5xl font-black mb-4">
             50+
           </h3>
           <p class="text-white/80">Industry Experts</p>
@@ -277,11 +277,64 @@
             </div>
         </div>
 
-
       </div>
 
     </main>
 
-    <footer></footer>
+    <footer>
+        <!-- Footer Container -->
+        <div class="relative w-full h-[550px] lg:h-[850px] bg-[url('assets/hero-bg.png')] bg-cover bg-center bg-no-repeat">
+
+
+            <div class="absolute left-1/2 -translate-x-1/2 top-[170px] lg:top-[270px] w-full text-center">
+
+                <p class="text-5xl lg:text-7xl font-bold">
+        Tech
+        <span
+          style="
+            background: linear-gradient(to right, #ff00d6, #7000ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+          "
+          >Wave</span>
+      </p>
+            </div>
+
+            <div class="absolute  left-1/2 -translate-x-1/2 bottom-60 lg:bottom-100 lg:left-1/2 lg:-translate-x-1/2 flex flex-col items-center gap-6">
+                
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:mb-6 lg:mb-8 ">
+            <div class="flex items-center gap-2">
+                <img src="assets/spotify.png" alt="">
+                <p class="text-base/[24px] text-white/60 mb-2.5">Spotify</p>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <img src="assets/apple-podcast.png" alt="">
+                <p class="text-base/[24px] text-white/60 mb-2.5">Apple</p>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <img src="assets/youtube-podcast.png" alt="">
+                <p class="text-base/[24px] text-white/60 mb-2.5">YouTube</p>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <img src="assets/twitter.png" alt="">
+                <p class="text-base/[24px] text-white/60 mb-2.5">Twitter</p>
+
+                
+            </div>
+            
+        </div>
+            </div>
+            <div class="absolute left-1/2 -translate-x-1/2 bottom-20 text-sm text-white/60 text-center">
+            &copy; Arshad Summy Project 3, 2026. All rights reserved.
+            </div>
+        </div>
+
+        
+          
+        
+    </footer>
   </body>
 </html>
